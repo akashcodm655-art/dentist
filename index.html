@@ -877,22 +877,26 @@
     #gallery { padding: 100px 0; background: var(--white); }
     .gallery-grid {
       display: grid;
-      grid-template-columns: 1.3fr 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 16px;
-      height: 420px;
     }
     .gallery-item {
       border-radius: var(--radius-sm);
       overflow: hidden;
       position: relative;
       cursor: pointer;
-      height: 100%;
+      height: 360px;
     }
     .gallery-item img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
       display: block;
+      transition: transform 0.5s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.06);
     }
     .gallery-overlay {
       position: absolute;
@@ -1351,8 +1355,7 @@
       .about-badge { right: 16px; }
       .contact-grid { grid-template-columns: 1fr; }
       .appt-grid { grid-template-columns: 1fr; }
-      .gallery-grid { grid-template-columns: 1fr 1fr; height: auto; }
-      .gallery-item { height: 240px; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
       .gallery-item:nth-child(1) { grid-column: span 2; }
     }
     @media (max-width: 768px) {
@@ -1365,8 +1368,8 @@
       .dentist-stats { gap: 20px; }
     }
     @media (max-width: 520px) {
-      .gallery-grid { grid-template-columns: 1fr; height: auto; }
-      .gallery-item { height: 240px; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-item { height: 260px; }
       .gallery-item:nth-child(1) { grid-column: span 1; }
       .hero-stats { flex-wrap: wrap; gap: 16px; }
       .footer-bottom { flex-direction: column; text-align: center; }
@@ -1790,15 +1793,15 @@
     </div>
     <div class="gallery-grid fade-up">
       <div class="gallery-item">
-        <img src="clinic-treatment-room.png" alt="Treatment Room with Dental Chairs" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        <img src="clinic-treatment-room.png" alt="Treatment Room with Dental Chairs" />
         <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
       </div>
       <div class="gallery-item">
-        <img src="clinic-reception.png" alt="Clinic Reception Area" style="width:100%;height:200px;object-fit:cover;display:block;" />
+        <img src="clinic-reception.png" alt="Clinic Reception Area" />
         <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
       </div>
       <div class="gallery-item">
-        <img src="clinic-equipment.png" alt="Dental Equipment – Endo-Mate DT" style="width:100%;height:200px;object-fit:cover;display:block;" />
+        <img src="clinic-equipment.png" alt="Dental Equipment – Endo-Mate DT" />
         <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
       </div>
 
@@ -2142,3 +2145,4 @@
 </script>
 </body>
 </html>
+
