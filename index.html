@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Shaikh's Dental Clinic and Implant Centre – Providing high-quality dental care in Panvel, Navi Mumbai. Book your appointment today." />
+  <meta name="keywords" content="dental clinic Panvel, dentist Navi Mumbai, dental implants, teeth whitening, root canal Panvel" />
+  <title>Dr. Shaikh's Dental Clinic & Implant Centre | Panvel, Navi Mumbai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --white: #ffffff;
+      --off-white: #f7fafd;
+      --light-blue: #e8f4fd;
+      --sky: #c8e6f7;
+      --teal: #1a7abf;
+      --teal-dark: #105a8e;
+      --teal-light: #3a9fd4;
+      --accent: #00b4d8;
+      --accent-warm: #f0a500;
+      --text-dark: #0d2137;
+      --text-mid: #2e4a63;
+      --text-muted: #6a8aa8;
+      --border: #d0e8f5;
+      --shadow-sm: 0 2px 12px rgba(26,122,191,0.08);
+      --shadow-md: 0 8px 32px rgba(26,122,191,0.14);
+      --shadow-lg: 0 20px 60px rgba(26,122,191,0.18);
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Cormorant Garamond', serif;
+      line-height: 1.2;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--light-blue); }
+    ::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 3px; }
+
+    /* ── Utility ── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .section-tag {
+      display: inline-block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--teal);
+      background: var(--light-blue);
+      padding: 6px 16px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--text-dark);
+      margin-bottom: 16px;
+    }
+    .section-sub {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      max-width: 600px;
+    }
+    .section-header { text-align: center; margin-bottom: 60px; }
+    .section-header .section-sub { margin: 0 auto; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      border-radius: 100px;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      border: none;
+    }
+    .btn-primary {
+      background: var(--teal);
+      color: var(--white);
+      box-shadow: 0 6px 24px rgba(26,122,191,0.35);
+    }
+    .btn-primary:hover {
+      background: var(--teal-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 32px rgba(26,122,191,0.45);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.6);
+      backdrop-filter: blur(4px);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.15);
+      border-color: var(--white);
+      transform: translateY(-2px);
+    }
+    .btn-teal-outline {
+      background: transparent;
+      color: var(--teal);
+      border: 2px solid var(--teal);
+    }
+    .btn-teal-outline:hover {
+      background: var(--teal);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    /* ── Animations ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up.delay-1 { transition-delay: 0.1s; }
+    .fade-up.delay-2 { transition-delay: 0.2s; }
+    .fade-up.delay-3 { transition-delay: 0.3s; }
+    .fade-up.delay-4 { transition-delay: 0.4s; }
+    .fade-up.delay-5 { transition-delay: 0.5s; }
+
+    /* ════════════════════════════════
+       NAVBAR
+    ════════════════════════════════ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: all 0.4s ease;
+    }
+    #navbar.scrolled {
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(20px);
+      padding: 10px 0;
+      box-shadow: 0 2px 20px rgba(26,122,191,0.12);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .nav-logo-icon {
+      width: 44px; height: 44px;
+      background: var(--teal);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      color: white;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+    .nav-logo:hover .nav-logo-icon { transform: rotate(-8deg) scale(1.05); }
+    .nav-logo-text { line-height: 1.2; }
+    .nav-logo-text strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      transition: color 0.3s;
+    }
+    #navbar:not(.scrolled) .nav-logo-text strong { color: white; }
+    .nav-logo-text span {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: var(--teal);
+      letter-spacing: 0.5px;
+    }
+    #navbar:not(.scrolled) .nav-logo-text span { color: rgba(255,255,255,0.8); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.9);
+      transition: color 0.3s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px; left: 0;
+      width: 0; height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: width 0.3s;
+    }
+    .nav-links a:hover::after { width: 100%; }
+    #navbar.scrolled .nav-links a { color: var(--text-mid); }
+    .nav-cta {
+      background: var(--white) !important;
+      color: var(--teal) !important;
+      padding: 10px 22px;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: all 0.3s ease !important;
+      box-shadow: var(--shadow-sm);
+    }
+    #navbar.scrolled .nav-cta {
+      background: var(--teal) !important;
+      color: white !important;
+    }
+    .nav-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md) !important;
+    }
+    .nav-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .nav-toggle span {
+      display: block;
+      width: 26px; height: 2px;
+      background: white;
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+    #navbar.scrolled .nav-toggle span { background: var(--text-dark); }
+
+    /* ════════════════════════════════
+       HERO
+    ════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0d2137 0%, #1a4a7a 40%, #1a7abf 100%);
+    }
+    .hero-bg-shapes {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .hero-bg-shapes::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,180,216,0.25) 0%, transparent 70%);
+      animation: float 8s ease-in-out infinite;
+    }
+    .hero-bg-shapes::after {
+      content: '';
+      position: absolute;
+      bottom: -150px; left: -100px;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(26,122,191,0.3) 0%, transparent 70%);
+      animation: float 10s ease-in-out infinite reverse;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-30px) scale(1.04); }
+    }
+
+    .hero-grid-overlay {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: white;
+      padding: 8px 18px;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 28px;
+      animation: fadeDown 0.8s ease forwards;
+    }
+    .hero-badge i { color: var(--accent); font-size: 0.9rem; }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-title {
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      color: white;
+      font-weight: 600;
+      margin-bottom: 24px;
+      animation: fadeInLeft 0.9s ease 0.1s both;
+      line-height: 1.1;
+    }
+    .hero-title span { color: var(--accent); }
+
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .hero-sub {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.78);
+      line-height: 1.75;
+      margin-bottom: 40px;
+      max-width: 520px;
+      animation: fadeInLeft 0.9s ease 0.25s both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeInLeft 0.9s ease 0.4s both;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 52px;
+      padding-top: 36px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      animation: fadeInLeft 0.9s ease 0.55s both;
+    }
+    .stat-item { text-align: left; }
+    .stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: white;
+      line-height: 1;
+    }
+    .stat-num span { color: var(--accent); }
+    .stat-label {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.6);
+      font-weight: 500;
+      margin-top: 4px;
+    }
+
+    .hero-visual {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      animation: fadeInRight 1s ease 0.3s both;
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .hero-card-main {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 24px;
+      padding: 40px;
+      text-align: center;
+    }
+    .hero-card-main .big-icon {
+      font-size: 5rem;
+      margin-bottom: 16px;
+      filter: drop-shadow(0 4px 20px rgba(0,180,216,0.4));
+    }
+    .hero-card-main h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: white;
+      margin-bottom: 8px;
+    }
+    .hero-card-main p {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+      line-height: 1.6;
+    }
+
+    .hero-cards-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .hero-mini-card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 20px;
+      transition: all 0.3s ease;
+    }
+    .hero-mini-card:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-4px);
+    }
+    .hero-mini-card i {
+      font-size: 1.6rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: block;
+    }
+    .hero-mini-card span {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.85);
+      font-weight: 500;
+    }
+
+    /* ════════════════════════════════
+       TRUST BAR
+    ════════════════════════════════ */
+    #trust-bar {
+      background: var(--teal-dark);
+      padding: 22px 0;
+    }
+    .trust-inner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: rgba(255,255,255,0.9);
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .trust-item i { color: var(--accent); font-size: 1rem; }
+
+    /* ════════════════════════════════
+       ABOUT
+    ════════════════════════════════ */
+    #about { padding: 100px 0; background: var(--white); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .about-visual { position: relative; }
+    .about-img-wrap {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .about-img-placeholder {
+      width: 100%;
+      height: 460px;
+      background: linear-gradient(135deg, var(--light-blue) 0%, var(--sky) 50%, rgba(26,122,191,0.15) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+    .about-img-placeholder i {
+      font-size: 5rem;
+      color: var(--teal);
+      opacity: 0.5;
+    }
+    .about-img-placeholder p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .about-badge {
+      position: absolute;
+      bottom: -24px; right: -24px;
+      background: var(--teal);
+      color: white;
+      border-radius: 20px;
+      padding: 20px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+    .about-badge .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      line-height: 1;
+      display: block;
+    }
+    .about-badge .lbl {
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0.85;
+    }
+    .about-decor {
+      position: absolute;
+      top: -24px; left: -24px;
+      width: 80px; height: 80px;
+      border: 3px solid var(--sky);
+      border-radius: 50%;
+      opacity: 0.6;
+    }
+    .about-content .section-tag { margin-bottom: 12px; }
+    .about-content p {
+      font-size: 1rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .about-feat {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 18px;
+      background: var(--off-white);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+    .about-feat:hover {
+      border-color: var(--teal);
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-2px);
+    }
+    .about-feat-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: var(--light-blue);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--teal);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .about-feat-text strong {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 2px;
+    }
+    .about-feat-text span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ════════════════════════════════
+       SERVICES
+    ════════════════════════════════ */
+    #services { padding: 100px 0; background: var(--off-white); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      border: 1px solid var(--border);
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--teal), var(--accent));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: transparent;
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 64px; height: 64px;
+      border-radius: 18px;
+      background: var(--light-blue);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.7rem;
+      color: var(--teal);
+      margin-bottom: 20px;
+      transition: all 0.3s ease;
+    }
+    .service-card:hover .service-icon {
+      background: var(--teal);
+      color: white;
+      transform: scale(1.1) rotate(-5deg);
+    }
+    .service-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--text-dark);
+    }
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--teal);
+      margin-top: 20px;
+      transition: gap 0.3s;
+    }
+    .service-card:hover .service-link { gap: 10px; }
+
+    /* ════════════════════════════════
+       DENTIST
+    ════════════════════════════════ */
+    #dentist { padding: 100px 0; background: var(--white); }
+    .dentist-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .dentist-content .section-title { margin-bottom: 8px; }
+    .dentist-title-tag {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1rem;
+      color: var(--teal);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .dentist-content p {
+      font-size: 1rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .qualifications {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+    }
+    .qual-badge {
+      background: var(--light-blue);
+      color: var(--teal-dark);
+      padding: 8px 16px;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .dentist-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+    .d-stat .num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--teal);
+      line-height: 1;
+    }
+    .d-stat .lbl {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 4px;
+    }
+
+    /* ════════════════════════════════
+       WHY CHOOSE US
+    ════════════════════════════════ */
+    #why {
+      padding: 100px 0;
+      background: linear-gradient(135deg, #0d2137 0%, #1a4a7a 60%, #1a7abf 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #why::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    #why .section-tag { background: rgba(255,255,255,0.12); color: var(--accent); }
+    #why .section-title { color: white; }
+    #why .section-sub { color: rgba(255,255,255,0.65); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .why-card {
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      transition: all 0.3s ease;
+    }
+    .why-card:hover {
+      background: rgba(255,255,255,0.12);
+      transform: translateY(-6px);
+      border-color: rgba(0,180,216,0.4);
+    }
+    .why-icon {
+      width: 56px; height: 56px;
+      border-radius: 16px;
+      background: rgba(0,180,216,0.2);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--accent);
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      transition: all 0.3s;
+    }
+    .why-card:hover .why-icon {
+      background: var(--accent);
+      color: white;
+    }
+    .why-card h3 {
+      color: white;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+    .why-card p {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    /* ════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════ */
+    #testimonials { padding: 100px 0; background: var(--off-white); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 32px;
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--sky);
+    }
+    .quote-icon {
+      font-size: 3rem;
+      color: var(--light-blue);
+      font-family: Georgia, serif;
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+    .stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+    .stars i { color: #f59e0b; font-size: 0.9rem; }
+    .testimonial-card p {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      line-height: 1.8;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .reviewer-avatar {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--teal), var(--accent));
+      display: flex; align-items: center; justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .reviewer-name strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+    .reviewer-name span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .treatment-tag {
+      position: absolute;
+      top: 24px; right: 24px;
+      background: var(--light-blue);
+      color: var(--teal);
+      padding: 4px 12px;
+      border-radius: 100px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    /* ════════════════════════════════
+       GALLERY
+    ════════════════════════════════ */
+    #gallery { padding: 100px 0; background: var(--white); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 16px;
+      height: 420px;
+    }
+    .gallery-item {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+      height: 100%;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(26,122,191,0.0);
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .gallery-overlay i {
+      color: white;
+      font-size: 1.5rem;
+      opacity: 0;
+      transform: scale(0.5);
+      transition: all 0.3s ease;
+    }
+    .gallery-item:hover .gallery-overlay {
+      background: rgba(26,122,191,0.65);
+    }
+    .gallery-item:hover .gallery-overlay i {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* Gallery colors */
+    .gc-1 { background: linear-gradient(135deg, #e0f2fe, #bae6fd); color: #0369a1; }
+    .gc-2 { background: linear-gradient(135deg, #f0fdf4, #bbf7d0); color: #166534; }
+    .gc-3 { background: linear-gradient(135deg, #fef3c7, #fde68a); color: #92400e; }
+    .gc-4 { background: linear-gradient(135deg, #fce7f3, #fbcfe8); color: #9d174d; }
+    .gc-5 { background: linear-gradient(135deg, #f5f3ff, #ede9fe); color: #5b21b6; }
+    .gc-6 { background: linear-gradient(135deg, #fff7ed, #fed7aa); color: #9a3412; }
+    .gc-7 { background: linear-gradient(135deg, #ecfeff, #a5f3fc); color: #155e75; }
+
+    /* ════════════════════════════════
+       APPOINTMENT
+    ════════════════════════════════ */
+    #appointment {
+      padding: 100px 0;
+      background: var(--off-white);
+    }
+    .appt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .appt-info .section-title { margin-bottom: 20px; }
+    .appt-info p {
+      color: var(--text-mid);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 32px;
+    }
+    .contact-items { display: flex; flex-direction: column; gap: 20px; }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px 20px;
+      background: var(--white);
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      transition: all 0.3s ease;
+    }
+    .contact-item:hover {
+      border-color: var(--teal);
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-item-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--light-blue);
+      color: var(--teal);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .contact-item strong {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 3px;
+    }
+    .contact-item span {
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .appt-form {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 44px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 8px; }
+    .form-group.full { grid-column: span 2; }
+    .form-group label {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-mid);
+      letter-spacing: 0.3px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 13px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      background: var(--off-white);
+      transition: all 0.3s ease;
+      outline: none;
+      resize: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      background: white;
+      box-shadow: 0 0 0 4px rgba(26,122,191,0.08);
+    }
+    .form-group textarea { height: 100px; }
+    .form-submit {
+      margin-top: 8px;
+      width: 100%;
+      justify-content: center;
+      padding: 16px;
+      font-size: 1rem;
+    }
+
+    /* ════════════════════════════════
+       CONTACT
+    ════════════════════════════════ */
+    #contact { padding: 100px 0; background: var(--white); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+    .contact-details .section-title { margin-bottom: 8px; }
+    .contact-details > p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+    .contact-info-list { display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px; }
+    .ci-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .ci-icon {
+      width: 44px; height: 44px;
+      border-radius: 12px;
+      background: var(--light-blue);
+      color: var(--teal);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .ci-text strong {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .ci-text span {
+      font-size: 0.92rem;
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #25D366;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 100px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      box-shadow: 0 6px 20px rgba(37,211,102,0.35);
+    }
+    .whatsapp-btn:hover {
+      background: #1fba58;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(37,211,102,0.45);
+    }
+    .map-container {
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      height: 420px;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* ════════════════════════════════
+       FOOTER
+    ════════════════════════════════ */
+    #footer {
+      background: var(--text-dark);
+      color: rgba(255,255,255,0.75);
+    }
+    .footer-top {
+      padding: 70px 0 50px;
+      display: grid;
+      grid-template-columns: 1.8fr 1fr 1fr 1.2fr;
+      gap: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-brand .nav-logo-icon {
+      background: rgba(255,255,255,0.1);
+      margin-bottom: 16px;
+    }
+    .footer-brand h3 {
+      font-size: 1.2rem;
+      color: white;
+      margin-bottom: 12px;
+    }
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.75;
+      max-width: 280px;
+    }
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .social-btn {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.07);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.95rem;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .social-btn:hover {
+      background: var(--teal);
+      color: white;
+      border-color: var(--teal);
+      transform: translateY(-3px);
+    }
+    .footer-col h4 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 20px;
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.65);
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--accent); }
+    .timing-list { display: flex; flex-direction: column; gap: 10px; }
+    .timing-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+    }
+    .timing-row span:first-child { color: rgba(255,255,255,0.5); }
+    .timing-row span:last-child {
+      color: rgba(255,255,255,0.85);
+      font-weight: 500;
+    }
+    .timing-row.closed span:last-child { color: #f87171; }
+    .footer-bottom {
+      padding: 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.4);
+    }
+    .footer-bottom p span { color: var(--accent); }
+
+    /* ════════════════════════════════
+       FLOATING BUTTONS
+    ════════════════════════════════ */
+    .float-btns {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: flex-end;
+    }
+    .float-btn {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem;
+      cursor: pointer;
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+      border: none;
+    }
+    .float-wa {
+      background: #25D366;
+      color: white;
+    }
+    .float-wa:hover {
+      transform: scale(1.15);
+      box-shadow: 0 8px 28px rgba(37,211,102,0.5);
+    }
+    .float-call {
+      background: var(--teal);
+      color: white;
+    }
+    .float-call:hover {
+      transform: scale(1.15);
+      box-shadow: 0 8px 28px rgba(26,122,191,0.5);
+    }
+    .float-btn .tooltip {
+      position: absolute;
+      right: 68px;
+      background: var(--text-dark);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+    }
+    .float-btn:hover .tooltip { opacity: 1; }
+
+    /* Toast notification */
+    .toast {
+      position: fixed;
+      bottom: 100px;
+      right: 28px;
+      background: var(--teal);
+      color: white;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      transform: translateX(200px);
+      opacity: 0;
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+      z-index: 9999;
+    }
+    .toast.show { transform: translateX(0); opacity: 1; }
+
+    /* ════════════════════════════════
+       MOBILE NAV DRAWER
+    ════════════════════════════════ */
+    .nav-drawer {
+      position: fixed;
+      top: 0; right: -100%;
+      width: min(320px, 85vw);
+      height: 100vh;
+      background: var(--white);
+      z-index: 2000;
+      padding: 32px 28px;
+      box-shadow: -4px 0 30px rgba(0,0,0,0.15);
+      transition: right 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+      overflow-y: auto;
+    }
+    .nav-drawer.open { right: 0; }
+    .drawer-close {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 32px;
+    }
+    .drawer-close button {
+      background: var(--light-blue);
+      border: none;
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      color: var(--teal);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+    .drawer-links { display: flex; flex-direction: column; gap: 4px; }
+    .drawer-links a {
+      padding: 13px 16px;
+      border-radius: 10px;
+      color: var(--text-mid);
+      font-weight: 500;
+      font-size: 1rem;
+      transition: all 0.2s;
+    }
+    .drawer-links a:hover {
+      background: var(--light-blue);
+      color: var(--teal);
+    }
+    .drawer-cta {
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+      z-index: 1999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .overlay.open { opacity: 1; pointer-events: all; }
+
+    /* ════════════════════════════════
+       RESPONSIVE
+    ════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .dentist-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; padding: 100px 0 60px; }
+      .hero-visual { display: none; }
+      .hero-stats { gap: 20px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-badge { right: 16px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .appt-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; height: auto; }
+      .gallery-item { height: 240px; }
+      .gallery-item:nth-child(1) { grid-column: span 2; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-toggle { display: flex; }
+      .footer-top { grid-template-columns: 1fr; gap: 32px; }
+      .appt-form { padding: 28px 20px; }
+      .form-grid { grid-template-columns: 1fr; }
+      .form-group.full { grid-column: span 1; }
+      .dentist-stats { gap: 20px; }
+    }
+    @media (max-width: 520px) {
+      .gallery-grid { grid-template-columns: 1fr; height: auto; }
+      .gallery-item { height: 240px; }
+      .gallery-item:nth-child(1) { grid-column: span 1; }
+      .hero-stats { flex-wrap: wrap; gap: 16px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════ NAVBAR ══════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <div class="nav-logo-icon"><i class="fas fa-tooth"></i></div>
+        <div class="nav-logo-text">
+          <strong>Dr. Shaikh's Dental</strong>
+          <span>& Implant Centre</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#dentist">Our Dentist</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#appointment" class="nav-cta">Book Appointment</a></li>
+      </ul>
+      <div class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="overlay" id="overlay" onclick="closeDrawer()"></div>
+<div class="nav-drawer" id="navDrawer">
+  <div class="drawer-close">
+    <button onclick="closeDrawer()" aria-label="Close menu"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="drawer-links">
+    <a href="#about" onclick="closeDrawer()">About Us</a>
+    <a href="#services" onclick="closeDrawer()">Our Services</a>
+    <a href="#dentist" onclick="closeDrawer()">Meet the Dentist</a>
+    <a href="#why" onclick="closeDrawer()">Why Choose Us</a>
+    <a href="#testimonials" onclick="closeDrawer()">Patient Reviews</a>
+    <a href="#gallery" onclick="closeDrawer()">Gallery</a>
+    <a href="#contact" onclick="closeDrawer()">Contact</a>
+  </div>
+  <div class="drawer-cta">
+    <a href="#appointment" class="btn btn-primary" onclick="closeDrawer()"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+    <a href="tel:09773480686" class="btn btn-teal-outline"><i class="fas fa-phone"></i> Call Now</a>
+  </div>
+</div>
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg-shapes"></div>
+  <div class="hero-grid-overlay"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <i class="fas fa-award"></i> Trusted Dental Care in Panvel
+        </div>
+        <h1 class="hero-title">
+          Healthy Smiles<br><span>Start Here</span>
+        </h1>
+        <p class="hero-sub">
+          Dr. Shaikh's Dental Clinic &amp; Implant Centre provides compassionate, high-quality dental care using the latest technology — right in the heart of Old Panvel, Navi Mumbai.
+        </p>
+        <div class="hero-btns">
+          <a href="#appointment" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+          <a href="tel:09773480686" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num">12<span>+</span></div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">5K<span>+</span></div>
+            <div class="stat-label">Happy Patients</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">20<span>+</span></div>
+            <div class="stat-label">Treatments Offered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">4.9<span>★</span></div>
+            <div class="stat-label">Patient Rating</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-main">
+          <div class="big-icon">🦷</div>
+          <h3>Advanced Dental Care</h3>
+          <p>State-of-the-art equipment &amp; techniques for the best dental outcomes</p>
+        </div>
+        <div class="hero-cards-row">
+          <div class="hero-mini-card">
+            <i class="fas fa-shield-alt"></i>
+            <span>Pain-Free Treatments</span>
+          </div>
+          <div class="hero-mini-card">
+            <i class="fas fa-clock"></i>
+            <span>Same-Day Appointments</span>
+          </div>
+          <div class="hero-mini-card">
+            <i class="fas fa-microscope"></i>
+            <span>Latest Technology</span>
+          </div>
+          <div class="hero-mini-card">
+            <i class="fas fa-heart"></i>
+            <span>Patient Comfort First</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ TRUST BAR ══════════════════════════ -->
+<div id="trust-bar">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-item"><i class="fas fa-check-circle"></i> BDS / MDS Qualified</div>
+      <div class="trust-item"><i class="fas fa-check-circle"></i> Digital X-Rays</div>
+      <div class="trust-item"><i class="fas fa-check-circle"></i> Sterilized Instruments</div>
+      <div class="trust-item"><i class="fas fa-check-circle"></i> Emergency Care Available</div>
+      <div class="trust-item"><i class="fas fa-check-circle"></i> EMI / Insurance Accepted</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════ ABOUT ══════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-up">
+        <div class="about-decor"></div>
+        <div class="about-img-wrap">
+          <div class="about-img-placeholder">
+            <i class="fas fa-hospital"></i>
+            <p>Clinic Interior Photo</p>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="num">12+</span>
+          <span class="lbl">Years of<br>Excellence</span>
+        </div>
+      </div>
+      <div class="about-content fade-up delay-2">
+        <span class="section-tag">About Our Clinic</span>
+        <h2 class="section-title">Your Trusted Partner<br>in Dental Health</h2>
+        <p>
+          Dr. Shaikh's Dental Clinic &amp; Implant Centre has been a cornerstone of dental health in Panvel, Navi Mumbai for over a decade. We are dedicated to providing comprehensive dental care in a warm, welcoming environment.
+        </p>
+        <p>
+          Our clinic blends the latest dental technology with a patient-first philosophy — ensuring every visit is comfortable, stress-free, and effective. From routine cleanings to complex implant surgeries, we handle it all under one roof.
+        </p>
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fas fa-microscope"></i></div>
+            <div class="about-feat-text">
+              <strong>Advanced Technology</strong>
+              <span>Digital X-rays &amp; modern tools</span>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fas fa-heart"></i></div>
+            <div class="about-feat-text">
+              <strong>Patient Comfort</strong>
+              <span>Anxiety-free dental visits</span>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fas fa-certificate"></i></div>
+            <div class="about-feat-text">
+              <strong>Expert Team</strong>
+              <span>Qualified &amp; experienced doctors</span>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-icon"><i class="fas fa-wallet"></i></div>
+            <div class="about-feat-text">
+              <strong>Affordable Care</strong>
+              <span>EMI &amp; insurance plans</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ SERVICES ══════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-title">Our Dental Services</h2>
+      <p class="section-sub">From preventive care to cosmetic dentistry and complex surgical procedures — we provide complete dental solutions for the whole family.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-up delay-1">
+        <div class="service-icon"><i class="fas fa-teeth"></i></div>
+        <h3>Teeth Cleaning</h3>
+        <p>Professional scaling, polishing, and deep cleaning to remove plaque and tartar, keeping your gums healthy and your smile bright.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-2">
+        <div class="service-icon"><i class="fas fa-fill-drip"></i></div>
+        <h3>Dental Fillings</h3>
+        <p>Tooth-colored composite fillings that restore decayed or damaged teeth to their natural shape, strength, and appearance.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-3">
+        <div class="service-icon"><i class="fas fa-tooth"></i></div>
+        <h3>Root Canal Treatment</h3>
+        <p>Gentle, pain-free root canal procedures to save infected or damaged teeth using modern endodontic techniques and rotary files.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-1">
+        <div class="service-icon"><i class="fas fa-star"></i></div>
+        <h3>Teeth Whitening</h3>
+        <p>Professional in-clinic whitening treatments that remove deep stains and discolouration, giving you a noticeably brighter smile.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-2">
+        <div class="service-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+        <h3>Dental Implants</h3>
+        <p>Permanent titanium implant solutions for missing teeth that look, feel, and function exactly like your natural teeth.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-3">
+        <div class="service-icon"><i class="fas fa-align-center"></i></div>
+        <h3>Braces / Orthodontics</h3>
+        <p>Metal braces, ceramic braces, and clear aligner options to straighten crooked teeth and correct bite issues at any age.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-1">
+        <div class="service-icon"><i class="fas fa-child"></i></div>
+        <h3>Pediatric Dentistry</h3>
+        <p>Child-friendly dental care in a fun, relaxed environment. From first check-ups to cavity prevention and fluoride treatments.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-2">
+        <div class="service-icon"><i class="fas fa-crown"></i></div>
+        <h3>Crowns &amp; Bridges</h3>
+        <p>Custom-fabricated dental crowns and bridges to restore broken teeth and replace missing ones with natural-looking results.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+      <div class="service-card fade-up delay-3">
+        <div class="service-icon"><i class="fas fa-bolt"></i></div>
+        <h3>Emergency Dental Care</h3>
+        <p>Prompt care for dental emergencies including severe toothaches, knocked-out teeth, broken crowns, and dental trauma.</p>
+        <span class="service-link">Learn More <i class="fas fa-arrow-right"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ DENTIST ══════════════════════════ -->
+<section id="dentist">
+  <div class="container">
+    <div class="dentist-grid">
+      <div class="dentist-content fade-up">
+        <span class="section-tag">Meet the Dentist</span>
+        <h2 class="section-title">Dr. Shaikh</h2>
+        <p class="dentist-title-tag"><i class="fas fa-stethoscope" style="margin-right:6px"></i>Chief Dental Surgeon &amp; Implantologist</p>
+        <p>
+          Dr. Shaikh is a highly qualified and compassionate dental professional with over 12 years of clinical experience. He founded Dr. Shaikh's Dental Clinic &amp; Implant Centre with a singular vision: to make world-class dental care accessible and affordable for every patient in Panvel and beyond.
+        </p>
+        <p>
+          Specializing in dental implantology, cosmetic dentistry, and oral rehabilitation, Dr. Shaikh is known for his gentle chairside manner, precision, and commitment to staying updated with the latest advances in dentistry.
+        </p>
+        <div class="qualifications">
+          <span class="qual-badge">BDS</span>
+          <span class="qual-badge">MDS (Oral Surgery)</span>
+          <span class="qual-badge">Implantology Certification</span>
+          <span class="qual-badge">Orthodontics Training</span>
+          <span class="qual-badge">Endodontics Certified</span>
+        </div>
+        <div class="dentist-stats">
+          <div class="d-stat">
+            <div class="num">12+</div>
+            <div class="lbl">Years Experience</div>
+          </div>
+          <div class="d-stat">
+            <div class="num">5,000+</div>
+            <div class="lbl">Patients Treated</div>
+          </div>
+          <div class="d-stat">
+            <div class="num">500+</div>
+            <div class="lbl">Implants Placed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WHY CHOOSE US ══════════════════════════ -->
+<section id="why">
+  <div class="container" style="position:relative;z-index:1">
+    <div class="section-header fade-up">
+      <span class="section-tag">Our Advantage</span>
+      <h2 class="section-title">Why Patients Choose Us</h2>
+      <p class="section-sub">We've built a reputation for excellence through consistent, patient-centric care and a relentless commitment to quality outcomes.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up delay-1">
+        <div class="why-icon"><i class="fas fa-user-md"></i></div>
+        <h3>Experienced Professionals</h3>
+        <p>Our team comprises highly qualified dental professionals with extensive clinical training and specialization across all branches of dentistry.</p>
+      </div>
+      <div class="why-card fade-up delay-2">
+        <div class="why-icon"><i class="fas fa-microscope"></i></div>
+        <h3>Modern Equipment</h3>
+        <p>We invest in the latest dental technology — digital X-rays, rotary endodontics, dental lasers — ensuring precise diagnostics and superior treatment outcomes.</p>
+      </div>
+      <div class="why-card fade-up delay-3">
+        <div class="why-icon"><i class="fas fa-couch"></i></div>
+        <h3>Comfortable Environment</h3>
+        <p>Our clinic is designed to put patients at ease with a calming ambiance, gentle approach, and sedation options for anxious patients.</p>
+      </div>
+      <div class="why-card fade-up delay-1">
+        <div class="why-icon"><i class="fas fa-tags"></i></div>
+        <h3>Affordable Treatment</h3>
+        <p>We believe quality dental care should be accessible to all. We offer competitive pricing, EMI options, and accept major insurance plans.</p>
+      </div>
+      <div class="why-card fade-up delay-2">
+        <div class="why-icon"><i class="fas fa-ambulance"></i></div>
+        <h3>Emergency Dental Care</h3>
+        <p>Dental emergencies don't wait. Our clinic accommodates same-day emergency appointments so you get prompt relief when you need it most.</p>
+      </div>
+      <div class="why-card fade-up delay-3">
+        <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Strict Sterilization</h3>
+        <p>Patient safety is our top priority. We follow strict infection control and sterilization protocols, exceeding all standard health and safety guidelines.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ TESTIMONIALS ══════════════════════════ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Patient Reviews</span>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <p class="section-sub">Don't just take our word for it — hear from the hundreds of patients who trust us with their smiles every day.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card fade-up delay-1">
+        <span class="treatment-tag">Dental Implant</span>
+        <div class="quote-icon">"</div>
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>I had been putting off getting an implant for years out of fear. Dr. Shaikh and his team made the entire process completely painless and stress-free. My new tooth looks and feels completely natural. I wish I hadn't waited so long!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">RK</div>
+          <div class="reviewer-name">
+            <strong>Rahul Kulkarni</strong>
+            <span>Panvel, Navi Mumbai</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up delay-2">
+        <span class="treatment-tag">Root Canal</span>
+        <div class="quote-icon">"</div>
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>I had terrible tooth pain and came in on an emergency basis. Dr. Shaikh saw me the same day, performed a root canal, and I left feeling absolutely no pain. The clinic is so clean and the staff is incredibly kind. Highly recommend!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">PS</div>
+          <div class="reviewer-name">
+            <strong>Priya Sharma</strong>
+            <span>Old Panvel</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up delay-3">
+        <span class="treatment-tag">Braces</span>
+        <div class="quote-icon">"</div>
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+        <p>My daughter's braces treatment has been excellent. Dr. Shaikh explained every step clearly to both me and my daughter. The results after 18 months are absolutely amazing — her confidence has completely transformed!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">AM</div>
+          <div class="reviewer-name">
+            <strong>Anjali Mishra</strong>
+            <span>Panvel</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card fade-up delay-1">
+        <span class="treatment-tag">Teeth Whitening</span>
+        <div class="quote-icon">"</div>
+        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p>Got professional teeth whitening done before my wedding and the results were absolutely stunning. Everyone at the wedding was asking me about my smile! The procedure was quick, comfortable, and very affordable. Thank you Dr. Shaikh!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">NK</div>
+          <div class="reviewer-name">
+            <strong>Neha Kadam</strong>
+            <span>Kharghar, Navi Mumbai</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ GALLERY ══════════════════════════ -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Our Clinic</span>
+      <h2 class="section-title">A Glimpse Inside</h2>
+      <p class="section-sub">Experience our modern, state-of-the-art dental facility designed for your comfort and care.</p>
+    </div>
+    <div class="gallery-grid fade-up">
+      <div class="gallery-item">
+        <img src="clinic-treatment-room.png" alt="Treatment Room with Dental Chairs" style="width:100%;height:100%;object-fit:cover;display:block;" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="clinic-reception.png" alt="Clinic Reception Area" style="width:100%;height:200px;object-fit:cover;display:block;" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+      <div class="gallery-item">
+        <img src="clinic-equipment.png" alt="Dental Equipment – Endo-Mate DT" style="width:100%;height:200px;object-fit:cover;display:block;" />
+        <div class="gallery-overlay"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ APPOINTMENT ══════════════════════════ -->
+<section id="appointment">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-info fade-up">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Book Your Appointment</h2>
+        <p>Ready for a healthier, more beautiful smile? Fill in your details and we'll confirm your appointment shortly. You can also call or WhatsApp us directly.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <strong>Phone</strong>
+              <span>09773480686</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>+91 97734 80686</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <strong>Address</strong>
+              <span>Shop No 2&amp;3, Al-Hilal Apt, MG Rd, Old Panvel</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <strong>Timings</strong>
+              <span>Mon–Sat: 10 AM–2 PM &amp; 6 PM–10 PM | Sun: Closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="appt-form fade-up delay-2">
+        <h3 style="font-size:1.5rem;margin-bottom:8px;color:var(--text-dark)">Request an Appointment</h3>
+        <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:28px">We'll confirm your slot within 1 hour during clinic hours.</p>
+        <form id="appointmentForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="Your mobile number" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date *</label>
+              <input type="date" id="date" required />
+            </div>
+            <div class="form-group full">
+              <label for="treatment">Treatment Needed *</label>
+              <select id="treatment" required>
+                <option value="" disabled selected>Select a treatment</option>
+                <option>Teeth Cleaning / Scaling</option>
+                <option>Dental Filling</option>
+                <option>Root Canal Treatment</option>
+                <option>Teeth Whitening</option>
+                <option>Dental Implant</option>
+                <option>Braces / Orthodontics</option>
+                <option>Pediatric Dentistry</option>
+                <option>Crown / Bridge</option>
+                <option>Emergency Dental Care</option>
+                <option>General Consultation / Check-up</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="message">Additional Message</label>
+              <textarea id="message" placeholder="Describe your concern or any special requirements..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <i class="fas fa-calendar-check"></i> Confirm Appointment
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-title">Visit Our Clinic</h2>
+      <p class="section-sub">Conveniently located on MG Road in Old Panvel, close to Janta Hotel. Easy access from Panvel Railway Station.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-details fade-up">
+        <h3 class="section-title" style="font-size:1.8rem">Get In Touch</h3>
+        <p>We're here to answer any questions you have and help you get the dental care you need.</p>
+        <div class="contact-info-list">
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="ci-text">
+              <strong>Address</strong>
+              <span>Shop No 2&amp;3, Al-Hilal Apartment, MG Rd,<br>near Janta Hotel, Kacchi Mohalla,<br>Old Panvel, Panvel, Navi Mumbai – 410206</span>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="ci-text">
+              <strong>Phone</strong>
+              <span><a href="tel:09773480686" style="color:var(--teal);font-weight:600">09773480686</a></span>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fas fa-clock"></i></div>
+            <div class="ci-text">
+              <strong>Clinic Hours</strong>
+              <span>Monday – Saturday: 10:00 AM – 2:00 PM &amp; 6:00 PM – 10:00 PM<br>Sunday: Closed</span>
+            </div>
+          </div>
+          <div class="ci-item">
+            <div class="ci-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="ci-text">
+              <strong>WhatsApp</strong>
+              <span>+91 97734 80686</span>
+            </div>
+          </div>
+        </div>
+        <a href="https://wa.me/919773480686?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Dr.%20Shaikh's%20Dental%20Clinic." target="_blank" class="whatsapp-btn" style="margin-top:28px">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+      </div>
+      <div class="map-container fade-up delay-2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15090.837498750923!2d73.08766975541991!3d18.988438300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7e8142af3c77d%3A0x285b5c763381ef9c!2sDr.%20Shaikh's%20Dental%20Clinic%20and%20Implant%20Centre!5e0!3m2!1sen!2sin!4v1772986976635!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Dr. Shaikh's Dental Clinic and Implant Centre"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo-icon" style="margin-bottom:16px"><i class="fas fa-tooth"></i></div>
+        <h3>Dr. Shaikh's Dental Clinic<br>&amp; Implant Centre</h3>
+        <p>Providing compassionate, high-quality dental care to families in Panvel and Navi Mumbai for over 12 years. Your smile is our mission.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://wa.me/919773480686" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-btn" aria-label="Google Maps"><i class="fab fa-google"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about">About Us</a>
+          <a href="#services">Our Services</a>
+          <a href="#dentist">Meet the Dentist</a>
+          <a href="#why">Why Choose Us</a>
+          <a href="#testimonials">Patient Reviews</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#appointment">Book Appointment</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <div class="footer-links">
+          <a href="#services">Teeth Cleaning</a>
+          <a href="#services">Dental Fillings</a>
+          <a href="#services">Root Canal</a>
+          <a href="#services">Teeth Whitening</a>
+          <a href="#services">Dental Implants</a>
+          <a href="#services">Braces</a>
+          <a href="#services">Pediatric Dentistry</a>
+          <a href="#services">Emergency Care</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Clinic Timings</h4>
+        <div class="timing-list">
+          <div class="timing-row"><span>Monday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row"><span>Tuesday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row"><span>Wednesday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row"><span>Thursday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row"><span>Friday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row"><span>Saturday</span><span>10 AM–2 PM, 6–10 PM</span></div>
+          <div class="timing-row closed"><span>Sunday</span><span>Closed</span></div>
+        </div>
+        <div style="margin-top:20px;padding:14px 16px;background:rgba(255,255,255,0.06);border-radius:10px;border:1px solid rgba(255,255,255,0.1)">
+          <p style="font-size:0.8rem;color:rgba(255,255,255,0.5);margin-bottom:6px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px">Address</p>
+          <p style="font-size:0.82rem;line-height:1.65">Shop No 2&amp;3, Al-Hilal Apt, MG Rd, near Janta Hotel, Kacchi Mohalla, Old Panvel, Navi Mumbai 410206</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Dr. Shaikh's Dental Clinic &amp; Implant Centre. All rights reserved. Designed with <span>♥</span> for healthier smiles.</p>
+      <p style="font-size:0.78rem">Privacy Policy &nbsp;|&nbsp; Terms of Use</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════ FLOATING BUTTONS ══════════════════════════ -->
+<div class="float-btns">
+  <a href="https://wa.me/919773480686?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="float-btn float-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="tooltip">Chat on WhatsApp</span>
+  </a>
+  <a href="tel:09773480686" class="float-btn float-call" aria-label="Call">
+    <i class="fas fa-phone-alt"></i>
+    <span class="tooltip">Call Us Now</span>
+  </a>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- ══════════════════════════ SCRIPTS ══════════════════════════ -->
+<script>
+  /* ── Navbar scroll ── */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  /* ── Mobile drawer ── */
+  const navToggle = document.getElementById('navToggle');
+  const navDrawer = document.getElementById('navDrawer');
+  const overlay = document.getElementById('overlay');
+
+  navToggle.addEventListener('click', () => {
+    navDrawer.classList.add('open');
+    overlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+
+  function closeDrawer() {
+    navDrawer.classList.remove('open');
+    overlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  /* ── Scroll animations ── */
+  const fadeEls = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  fadeEls.forEach(el => observer.observe(el));
+
+  /* ── Set min date for appointment ── */
+  const dateInput = document.getElementById('date');
+  if (dateInput) {
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    dateInput.min = `${yyyy}-${mm}-${dd}`;
+  }
+
+  /* ── Form submit ── */
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    showToast(`✓ Thank you, ${name.split(' ')[0]}! We'll confirm your appointment shortly.`);
+    e.target.reset();
+  }
+
+  /* ── Toast ── */
+  function showToast(msg) {
+    const toast = document.getElementById('toast');
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 4000);
+  }
+
+  /* ── Smooth scroll offset for fixed navbar ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  /* ── Counter animation ── */
+  function animateCounter(el, target, suffix = '') {
+    let current = 0;
+    const duration = 2000;
+    const step = target / (duration / 16);
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(current).toLocaleString() + suffix;
+    }, 16);
+  }
+
+  /* ── Pulse animation for floating buttons ── */
+  const floatBtns = document.querySelectorAll('.float-btn');
+  let pulseTimer;
+  function pulseBtns() {
+    floatBtns.forEach(btn => {
+      btn.style.transform = 'scale(1.12)';
+      setTimeout(() => btn.style.transform = '', 300);
+    });
+    pulseTimer = setTimeout(pulseBtns, 5000);
+  }
+  setTimeout(pulseBtns, 3000);
+</script>
+</body>
+</html>
